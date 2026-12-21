@@ -1,0 +1,9 @@
+target,principle,auc_gap,eo_gap,ece_gap,cv_gap,temporal_gap,perturbation_drop,shap_hhi,model_card_score
+dm,G1_fairness,0.028,0.429,0.07,,,,,
+hp,G1_fairness,0.087,0.281,0.025,,,,,
+dm,G2_robustness,,,,0.019,0.042,0.006,,
+hp,G2_robustness,,,,0.038,0.177,0.005,,
+dm,G3_transparency,,,,,,,0.277,
+hp,G3_transparency,,,,,,,0.088,
+dm,G4_accountability,,,,,,,,0.9
+hp,G4_accountability,,,,,,,,0.9

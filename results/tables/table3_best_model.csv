@@ -1,0 +1,13 @@
+target,stratum,algorithm,cv_auc,holdout_auc
+dm,middle_female,XGB,0.935,0.94
+dm,middle_male,XGB,0.913,0.888
+dm,old_female,RF,0.933,0.95
+dm,old_male,XGB,0.92,0.926
+dm,young_female,XGB,0.949,0.921
+dm,young_male,XGB,0.938,0.911
+hp,middle_female,XGB,0.676,0.67
+hp,middle_male,XGB,0.635,0.67
+hp,old_female,XGB,0.688,0.669
+hp,old_male,XGB,0.667,0.645
+hp,young_female,XGB,0.76,0.659
+hp,young_male,RF,0.696,0.747
